@@ -1,0 +1,186 @@
+* {
+    margin: 0;
+    /* reset margin */
+    padding: 0;
+    /* reset padding */
+    box-sizing: border-box;
+    /* idk */
+}
+
+:root {
+
+    --Green: hsl(158, 36%, 37%);
+    --Green-two: hsl(158, 42%, 18%);
+    --Black: hsl(212, 21%, 14%);
+    --Grey: hsl(228, 12%, 48%);
+    --Cream: hsl(30, 38%, 92%);
+    --White: hsl(0, 0%, 100%);
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--Cream);
+    min-height: 100vh;
+    gap: 10px;
+}
+
+
+.container {
+    display: flex;
+    flex-direction: row;
+    max-width: 450px;
+    background-color: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.parent {
+    display: flex;
+    align-items: start;
+    flex-direction: column;
+    margin-left: 20px;
+    max-width: 200px;
+    margin-top: 30px;
+    padding-right: 20px;
+}
+
+.perfume {
+    font-family: 'Montserrat';
+    font-weight: 500;
+    color: var(--Grey);
+    letter-spacing: 5px;
+    margin-bottom: 10px;
+    font-size: .7rem;
+}
+
+.gabrielle {
+    font-family: 'fraunces';
+    font-weight: 700;
+    font-size: 1.7rem;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.photo img {
+    height: 100%;
+    width: 100%;
+}
+
+.floral {
+    color: var(--Grey);
+    font-family: 'Montserrat';
+    font-size: .6rem;
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+
+.price {
+    display: flex;
+    gap: 15px;
+}
+
+
+.sale {
+    font-weight: 700;
+    font-size: 1.6rem;
+    font-family: 'fraunces';
+    color: var(--Green);
+    margin-top: 5px;
+}
+
+.old-sale {
+    font-family: 'montserrat';
+    color: var(--Grey);
+    text-decoration: line-through;
+    transform: translateY(10px) translatex(-5px);
+    font-size: .5rem;
+    margin-top: 5px;
+}
+
+.cart {
+    display: flex;
+    background: var(--Green);
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    margin-top: 20px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border-radius: 10px;
+    gap: 10px;
+    font-family: 'montserrat';
+    font-weight: 700;
+    color: var(--White);
+    transition: background-color 0.3s ease;
+}
+
+.pay {
+    font-size: .8rem;
+}
+
+
+.cart:hover {
+    background-color: var(--Green-two);
+    cursor: pointer;
+}
+
+.attribution {
+    font-size: 11px;
+    color: var(--Grey);
+    text-align: center;
+}
+
+
+.attribution a {
+    color: var(--Green);
+}
+
+
+@media (max-width:768px) {
+    .container {
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        justify-content: center;
+        background-color: #fff;
+        border-radius: 20px;
+        overflow: hidden;
+        padding-bottom: 10px;
+        max-width: 90vw;
+
+    }
+
+    .parent {
+        max-width: 100%;
+        margin-left: 0;
+        padding: 20px;
+        margin-top: 10px;
+    }
+
+    .perfume {
+        font-size: 1rem;
+    }
+
+    .gabrielle {
+        font-size: 2rem;
+    }
+
+    .floral {
+        font-size: 1rem;
+        font-weight: 500;
+        margin-top: 10px;
+    }
+
+    .cart {
+        padding-top: 15px;
+        padding-bottom: 15px;
+
+    }
+
+    .pay {
+        font-size: 1rem;
+    }
+}
